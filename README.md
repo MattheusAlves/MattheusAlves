@@ -1,55 +1,57 @@
 # Hi, I'm Matheus Alves 👋
 
-### Full-stack development · React · Next.js · Node.js
+**Senior Software Engineer** · Campinas, Brazil  
+Building thoughtful web experiences with React, Next.js, and TypeScript.
 
-I'm a Senior Software Engineer at Venturus, based in Campinas, Brazil. I build complex web interfaces and explore full-stack and mobile development with JavaScript and TypeScript.
+I work across frontend architecture and full-stack development, with a particular interest in complex interfaces, performance, and the tools that make teams more effective. I'm open to full-stack opportunities where I can keep learning and build useful products.
 
-I'm looking for **full-stack opportunities** where I can contribute, keep learning, and build useful products.
-
----
-
-### Professional experience
-
-**Venturus** · Software Developer → Senior Software Engineer · 2021–present
-
-- Built a high-performance Pub/Sub-based form library for complex, large-scale forms, improving data consistency and supporting simultaneous editing.
-- Optimized interactive data tables with 100–1,000 rows and over 44 columns using virtualization, React hooks, code splitting, and performance benchmarking.
-- Designed AI-assisted development workflows with custom skills for an internal Claude Code plugin, adopted by seven developers; selected as the team's AI Champion.
-- Developed front-end architecture and features involving state management, WebSockets, analytics, and complex UI components.
-
-### What I work with
-
-**Languages** · JavaScript, TypeScript  
-**Frontend** · React, Next.js, React Native, Sass  
-**Backend & tooling** · Node.js, NestJS, APIs, PostgreSQL, MongoDB, GitHub Actions  
-**Architecture project stack** · RabbitMQ, Docker, Kubernetes, Terraform, AWS
-
-### Selected projects
-
-🏗️ **[Service Orders Platform](https://github.com/arch-soat13-org)** · 2026  
-A collaborative project from my postgraduate studies in Software Architecture at FIAP. Built with NestJS and TypeScript, the platform uses event-driven workflows with RabbitMQ and infrastructure using Docker, Kubernetes, Terraform, and AWS.
-
-The platform spans six repositories:
-
-- **Services:** [Service orders](https://github.com/arch-soat13-org/app-service-orders) · [Billing](https://github.com/arch-soat13-org/app-service-orders-billing) · [Execution](https://github.com/arch-soat13-org/app-service-orders-execution) · [Customer authentication Lambda](https://github.com/arch-soat13-org/app-service-orders-lambda)
-- **Infrastructure:** [Kubernetes & AWS](https://github.com/arch-soat13-org/app-service-orders-infra-k8s) · [PostgreSQL on AWS RDS](https://github.com/arch-soat13-org/app-service-orders-infra-db)
-
-**Earlier personal, academic, and course projects · 2020–2021**
-
-🎬 **[MS — Movies and Series](https://github.com/MattheusAlves/ms-movies)**  
-A personal project for exploring movies and TV shows, built with Next.js, React, SWR, and serverless functions. [View demo](https://ms-movies.vercel.app/)
-
-🎓 **[Student Support App](https://github.com/MattheusAlves/tcc-2020)**  
-My computer science graduation project: a React Native and Node.js app for finding tutors, with geolocation, chat, and a forum.
-
-👥 **[Squad Management Tool](https://github.com/MattheusAlves/squad-management-tool)**  
-A selection-process project built with Next.js, React, TypeScript, and serverless functions. [View demo](https://squad-management-tool-puce.vercel.app/)
-
-🌊 **[Surf Forecast](https://github.com/MattheusAlves/surf-forecast)**  
-A course project exploring a surf forecast application with Node.js, TypeScript, MongoDB, and test-driven development.
+[LinkedIn](https://www.linkedin.com/in/mattheus-alves/) · [Explore my repositories](https://github.com/MattheusAlves?tab=repositories)
 
 ---
 
-### Let's connect
+## What I do
 
-[LinkedIn](https://www.linkedin.com/in/mattheus-alves/) · [GitHub repositories](https://github.com/MattheusAlves?tab=repositories)
+At **Venturus**, where I've worked since 2021, I build and improve software for complex workflows. Highlights include:
+
+- Built a Pub/Sub-based form library for large-scale forms and simultaneous editing.
+- Improved performance in data-heavy tables using virtualization, React hooks, code splitting, and benchmarking.
+- Designed AI-assisted development workflows and custom skills for an internal Claude Code plugin adopted by seven developers; selected as the team's AI Champion.
+- Developed frontend architecture and features involving state management, WebSockets, analytics, and complex UI components.
+
+## Selected work
+
+### 🏗️ [Service Orders Platform](https://github.com/arch-soat13-org)
+
+A collaborative software architecture postgraduate project at FIAP. An event-driven platform built with **NestJS, TypeScript, and RabbitMQ**, with infrastructure using Docker, Kubernetes, Terraform, and AWS.
+
+[Service orders](https://github.com/arch-soat13-org/app-service-orders) · [Billing](https://github.com/arch-soat13-org/app-service-orders-billing) · [Execution](https://github.com/arch-soat13-org/app-service-orders-execution) · [Authentication](https://github.com/arch-soat13-org/app-service-orders-lambda) · [Infrastructure](https://github.com/arch-soat13-org/app-service-orders-infra-k8s) · [Database](https://github.com/arch-soat13-org/app-service-orders-infra-db)
+
+### 🎬 [MS — Movies and Series](https://github.com/MattheusAlves/ms-movies) · [Live demo](https://ms-movies.vercel.app/)
+
+A movie and TV discovery app with search, title details, streaming availability, and a browser-local watchlist. Built with **Next.js, React, and SWR**.
+
+### 🎓 [Student Support App](https://github.com/MattheusAlves/tcc-2020)
+
+My computer science graduation project: a **React Native and Node.js** app for finding tutors, with geolocation, chat, and a forum.
+
+<details>
+<summary><strong>More projects</strong></summary>
+<br>
+
+- [Squad Management Tool](https://github.com/MattheusAlves/squad-management-tool) — a selection-process project built with Next.js, React, TypeScript, and serverless functions. [Live demo](https://squad-management-tool-puce.vercel.app/)
+- [Surf Forecast](https://github.com/MattheusAlves/surf-forecast) — a course project exploring Node.js, TypeScript, MongoDB, and test-driven development.
+
+</details>
+
+## Toolbox
+
+| | |
+| --- | --- |
+| **Languages** | JavaScript · TypeScript |
+| **Frontend** | React · Next.js · React Native · Sass |
+| **Backend & data** | Node.js · NestJS · APIs · PostgreSQL · MongoDB |
+| **Infrastructure & tooling** | RabbitMQ · Docker · Kubernetes · Terraform · AWS · GitHub Actions |
+
+---
+
+[Let's connect on LinkedIn →](https://www.linkedin.com/in/mattheus-alves/)
