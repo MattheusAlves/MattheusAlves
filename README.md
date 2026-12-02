@@ -1,7 +1,7 @@
 # Hi, I'm Matheus Alves 👋
 
 **Senior Software Engineer** · Campinas, Brazil  
-Building thoughtful web experiences with React, Next.js, and TypeScript.
+Building thoughtful web experiences with React, Next.js, Node.js, TypeScript and GO.
 
 I work across frontend architecture and full-stack development, with a particular interest in complex interfaces, performance, and the tools that make teams more effective. I'm open to full-stack opportunities where I can keep learning and build useful products.
 
